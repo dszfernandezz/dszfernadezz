@@ -8,7 +8,7 @@
 <!--About Me-->
 <h2 id="-about-me"><picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="30px"></picture> About me</h2>
 <ul>
-<li>I'am student of System of Information at UFSM</li>
+<li>Information Systems Student at UFSM</li>
 </ul>
 <br>
 <h2 id="️-my-skills">🛠️ My Skills</h2>
